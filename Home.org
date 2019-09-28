@@ -1,0 +1,15 @@
+Rose-Hulman Rover Team UI Development Design Plan
+
+Install required libraries and environment
+User interface library: PyQt5, Environment: python 3.6, anaconda env
+Design Overall layout for UI
+On/off Switch: should terminate rover or bring up the rover
+Data Table: displays all needed sensory and feedback information
+GPS Coordinates, CAN data, Control direction, X_Speed, Y_speed, heading, exceptions/interrupts, subsystems status...
+Dashboard: button groups, combo boxes for executing different subsystems
+Video Window: displays live video feedback from the rover
+Live GPS showing on google map
+Develop UI 
+Study the ROS publisher and subscriber to get data
+Communicate with each subsystem people to see how do they transmit data
+Put google map api with the GPS coordinates.
