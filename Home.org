@@ -13,4 +13,4 @@ Develop UI
 Study the ROS publisher and subscriber to get data
 Communicate with each subsystem people to see how do they transmit data
 Put google map api with the GPS coordinates.
-[[/Rover User INterface/Rover UI design.jpg][ALT TEXT]]
+[[/Rover User INterface/Rover UI design.jpg |ALT TEXT]]
