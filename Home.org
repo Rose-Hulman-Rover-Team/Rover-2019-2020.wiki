@@ -1,5 +1,3 @@
-[[https://github.com/Rose-Hulman-Rover-Team/Rover-2019-2020/blob/master/Rover%20User%20INterface/Rover%20UI%20design.jpg]]Rose-Hulman Rover Team UI Development Design Plan
-
 Install required libraries and environment
 User interface library: PyQt5, Environment: python 3.6, anaconda env
 Design Overall layout for UI
@@ -13,4 +11,5 @@ Develop UI
 Study the ROS publisher and subscriber to get data
 Communicate with each subsystem people to see how do they transmit data
 Put google map api with the GPS coordinates.
-[[/Rover User INterface/Rover UI design.jpg |ALT TEXT]]
+
+[[https://github.com/Rose-Hulman-Rover-Team/Rover-2019-2020/blob/master/Rover%20User%20INterface/Rover%20UI%20design.jpg]]Rose-Hulman Rover Team UI Development Design Plan
