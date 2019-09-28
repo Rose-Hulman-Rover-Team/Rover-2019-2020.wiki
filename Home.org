@@ -14,4 +14,4 @@ Study the ROS publisher and subscriber to get data
 Communicate with each subsystem people to see how do they transmit data
 Put google map api with the GPS coordinates.
 
-[[ ![Rover UI design](https://user-images.githubusercontent.com/55261786/65819841-646fe980-e1ef-11e9-9ef6-eba90da65d06.jpg)]]
+https://user-images.githubusercontent.com/55261786/65819841-646fe980-e1ef-11e9-9ef6-eba90da65d06.jpg
