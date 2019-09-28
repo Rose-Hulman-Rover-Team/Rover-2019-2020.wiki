@@ -1,4 +1,4 @@
-Rose-Hulman Rover Team UI Development Design Plan
+[[https://github.com/Rose-Hulman-Rover-Team/Rover-2019-2020/blob/master/Rover%20User%20INterface/Rover%20UI%20design.jpg]]Rose-Hulman Rover Team UI Development Design Plan
 
 Install required libraries and environment
 User interface library: PyQt5, Environment: python 3.6, anaconda env
